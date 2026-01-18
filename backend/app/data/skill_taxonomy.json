@@ -1,0 +1,310 @@
+{
+  "skills": [
+    {
+      "name": "Programming Basics",
+      "category": "Fundamentals",
+      "difficulty": 1,
+      "learning_time_weeks": 4,
+      "prerequisites": [],
+      "market_demand": 0.9,
+      "description": "Core programming concepts and logic"
+    },
+    {
+      "name": "Python",
+      "category": "Backend",
+      "difficulty": 2,
+      "learning_time_weeks": 6,
+      "prerequisites": ["Programming Basics"],
+      "market_demand": 0.95,
+      "description": "Python programming language"
+    },
+    {
+      "name": "FastAPI",
+      "category": "Backend",
+      "difficulty": 3,
+      "learning_time_weeks": 3,
+      "prerequisites": ["Python"],
+      "market_demand": 0.85,
+      "description": "Modern Python web framework"
+    },
+    {
+      "name": "Django",
+      "category": "Backend",
+      "difficulty": 3,
+      "learning_time_weeks": 4,
+      "prerequisites": ["Python"],
+      "market_demand": 0.80,
+      "description": "Full-featured Python web framework"
+    },
+    {
+      "name": "SQL",
+      "category": "Database",
+      "difficulty": 2,
+      "learning_time_weeks": 4,
+      "prerequisites": ["Programming Basics"],
+      "market_demand": 0.90,
+      "description": "Database query language"
+    },
+    {
+      "name": "PostgreSQL",
+      "category": "Database",
+      "difficulty": 3,
+      "learning_time_weeks": 2,
+      "prerequisites": ["SQL"],
+      "market_demand": 0.85,
+      "description": "Advanced relational database"
+    },
+    {
+      "name": "MongoDB",
+      "category": "Database",
+      "difficulty": 3,
+      "learning_time_weeks": 3,
+      "prerequisites": ["Programming Basics"],
+      "market_demand": 0.75,
+      "description": "NoSQL document database"
+    },
+    {
+      "name": "HTML/CSS",
+      "category": "Frontend",
+      "difficulty": 1,
+      "learning_time_weeks": 3,
+      "prerequisites": [],
+      "market_demand": 0.85,
+      "description": "Web markup and styling"
+    },
+    {
+      "name": "JavaScript",
+      "category": "Frontend",
+      "difficulty": 2,
+      "learning_time_weeks": 6,
+      "prerequisites": ["HTML/CSS"],
+      "market_demand": 0.95,
+      "description": "Core web programming language"
+    },
+    {
+      "name": "React",
+      "category": "Frontend",
+      "difficulty": 3,
+      "learning_time_weeks": 5,
+      "prerequisites": ["JavaScript"],
+      "market_demand": 0.90,
+      "description": "Popular JavaScript library"
+    },
+    {
+      "name": "Vue",
+      "category": "Frontend",
+      "difficulty": 3,
+      "learning_time_weeks": 4,
+      "prerequisites": ["JavaScript"],
+      "market_demand": 0.70,
+      "description": "Progressive JavaScript framework"
+    },
+    {
+      "name": "Angular",
+      "category": "Frontend",
+      "difficulty": 4,
+      "learning_time_weeks": 6,
+      "prerequisites": ["JavaScript", "TypeScript"],
+      "market_demand": 0.75,
+      "description": "Enterprise JavaScript framework"
+    },
+    {
+      "name": "TypeScript",
+      "category": "Frontend",
+      "difficulty": 3,
+      "learning_time_weeks": 3,
+      "prerequisites": ["JavaScript"],
+      "market_demand": 0.85,
+      "description": "Typed superset of JavaScript"
+    },
+    {
+      "name": "Git",
+      "category": "DevOps",
+      "difficulty": 2,
+      "learning_time_weeks": 2,
+      "prerequisites": ["Programming Basics"],
+      "market_demand": 0.95,
+      "description": "Version control system"
+    },
+    {
+      "name": "Linux",
+      "category": "DevOps",
+      "difficulty": 3,
+      "learning_time_weeks": 4,
+      "prerequisites": [],
+      "market_demand": 0.85,
+      "description": "Unix-like operating system"
+    },
+    {
+      "name": "Docker",
+      "category": "DevOps",
+      "difficulty": 3,
+      "learning_time_weeks": 4,
+      "prerequisites": ["Linux", "Git"],
+      "market_demand": 0.90,
+      "description": "Containerization platform"
+    },
+    {
+      "name": "Kubernetes",
+      "category": "DevOps",
+      "difficulty": 5,
+      "learning_time_weeks": 6,
+      "prerequisites": ["Docker"],
+      "market_demand": 0.85,
+      "description": "Container orchestration"
+    },
+    {
+      "name": "AWS",
+      "category": "Cloud",
+      "difficulty": 4,
+      "learning_time_weeks": 8,
+      "prerequisites": ["Git", "Linux"],
+      "market_demand": 0.90,
+      "description": "Amazon cloud platform"
+    },
+    {
+      "name": "Azure",
+      "category": "Cloud",
+      "difficulty": 4,
+      "learning_time_weeks": 8,
+      "prerequisites": ["Git", "Linux"],
+      "market_demand": 0.80,
+      "description": "Microsoft cloud platform"
+    },
+    {
+      "name": "CI/CD",
+      "category": "DevOps",
+      "difficulty": 4,
+      "learning_time_weeks": 3,
+      "prerequisites": ["Git", "Docker"],
+      "market_demand": 0.85,
+      "description": "Continuous integration/deployment"
+    },
+    {
+      "name": "REST API",
+      "category": "Backend",
+      "difficulty": 3,
+      "learning_time_weeks": 3,
+      "prerequisites": ["Python"],
+      "market_demand": 0.90,
+      "description": "RESTful API design"
+    },
+    {
+      "name": "GraphQL",
+      "category": "Backend",
+      "difficulty": 4,
+      "learning_time_weeks": 4,
+      "prerequisites": ["REST API"],
+      "market_demand": 0.70,
+      "description": "Query language for APIs"
+    },
+    {
+      "name": "Microservices",
+      "category": "Architecture",
+      "difficulty": 5,
+      "learning_time_weeks": 6,
+      "prerequisites": ["REST API", "Docker"],
+      "market_demand": 0.85,
+      "description": "Distributed system architecture"
+    },
+    {
+      "name": "System Design",
+      "category": "Architecture",
+      "difficulty": 5,
+      "learning_time_weeks": 8,
+      "prerequisites": ["Microservices", "Database"],
+      "market_demand": 0.90,
+      "description": "Scalable system architecture"
+    },
+    {
+      "name": "Data Structures",
+      "category": "Fundamentals",
+      "difficulty": 3,
+      "learning_time_weeks": 6,
+      "prerequisites": ["Programming Basics"],
+      "market_demand": 0.95,
+      "description": "Core computer science concepts"
+    },
+    {
+      "name": "Algorithms",
+      "category": "Fundamentals",
+      "difficulty": 4,
+      "learning_time_weeks": 8,
+      "prerequisites": ["Data Structures"],
+      "market_demand": 0.90,
+      "description": "Problem-solving techniques"
+    },
+    {
+      "name": "Machine Learning",
+      "category": "AI/ML",
+      "difficulty": 5,
+      "learning_time_weeks": 10,
+      "prerequisites": ["Python", "Mathematics"],
+      "market_demand": 0.95,
+      "description": "AI and ML fundamentals"
+    },
+    {
+      "name": "Deep Learning",
+      "category": "AI/ML",
+      "difficulty": 5,
+      "learning_time_weeks": 12,
+      "prerequisites": ["Machine Learning"],
+      "market_demand": 0.85,
+      "description": "Neural networks and AI"
+    },
+    {
+      "name": "TensorFlow",
+      "category": "AI/ML",
+      "difficulty": 4,
+      "learning_time_weeks": 6,
+      "prerequisites": ["Machine Learning", "Python"],
+      "market_demand": 0.80,
+      "description": "ML framework"
+    },
+    {
+      "name": "PyTorch",
+      "category": "AI/ML",
+      "difficulty": 4,
+      "learning_time_weeks": 6,
+      "prerequisites": ["Machine Learning", "Python"],
+      "market_demand": 0.85,
+      "description": "ML framework"
+    },
+    {
+      "name": "Mathematics",
+      "category": "Fundamentals",
+      "difficulty": 4,
+      "learning_time_weeks": 12,
+      "prerequisites": [],
+      "market_demand": 0.75,
+      "description": "Statistics and linear algebra"
+    },
+    {
+      "name": "Testing",
+      "category": "QA",
+      "difficulty": 2,
+      "learning_time_weeks": 3,
+      "prerequisites": ["Programming Basics"],
+      "market_demand": 0.80,
+      "description": "Software testing practices"
+    },
+    {
+      "name": "Security",
+      "category": "Security",
+      "difficulty": 4,
+      "learning_time_weeks": 6,
+      "prerequisites": ["Backend", "Networking"],
+      "market_demand": 0.90,
+      "description": "Application security"
+    },
+    {
+      "name": "Networking",
+      "category": "Infrastructure",
+      "difficulty": 3,
+      "learning_time_weeks": 4,
+      "prerequisites": [],
+      "market_demand": 0.75,
+      "description": "Network protocols and concepts"
+    }
+  ]
+}

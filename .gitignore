@@ -1,0 +1,55 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.so
+*.pyc
+*.pyo
+
+# Distribution / packaging
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Environment files (local secrets)
+.env
+.env.*
+
+# IDE / editor stuff
+.vscode/
+.idea/
+*.swp
+*~
+
+# Optional: OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Docker related (ignore local build artifacts, but not pyproject.toml/poetry.lock)
+docker-compose.override.yml
+docker-compose.override.yml.*.local
+GEMINI.md
+
+#the node module and the gemini markdown file
+GEMINI.md
+node_modules
+
+# Gemini specific files
+frontend_report.md
+context_log.md
+CHANGELOG.md
+log_updates/
+
+# Database
+*.db
+*.sqlite3
+backend/wevolve_app.db
+
+jobs.csv

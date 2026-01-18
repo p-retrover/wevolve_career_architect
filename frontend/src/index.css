@@ -1,0 +1,77 @@
+:root {
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+
+  /* Wevolve color palette */
+  --primary-teal: #5fa8a8;
+  --primary-teal-light: #7cb8b8;
+  --primary-teal-dark: #4a9999;
+  --background-light: #f0f8f8;
+  --background-white: #ffffff;
+  --text-dark: #2d5555;
+  --text-light: #5a7575;
+  --border-light: #d9f0f0;
+  --shadow-color: rgba(95, 168, 168, 0.1);
+
+  color: var(--text-dark);
+  background-color: var(--background-white);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--background-light);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-dark);
+  font-weight: 600;
+}
+
+a {
+  font-weight: 500;
+  color: var(--primary-teal);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--primary-teal-dark);
+}
+
+button {
+  border-radius: 8px;
+  border: 2px solid var(--primary-teal);
+  padding: 0.6em 1.4em;
+  font-size: 1em;
+  font-weight: 600;
+  font-family: inherit;
+  background-color: var(--primary-teal);
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: var(--primary-teal-dark);
+  border-color: var(--primary-teal-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px var(--shadow-color);
+}
+
+button:active {
+  transform: translateY(0);
+}
