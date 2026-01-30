@@ -1,3 +1,6 @@
+[tool.poetry]
+package-mode = false # This tells Poetry: "I'm just managing a project, not building a library"
+
 [project]
 name = "wevolve-backend"
 version = "0.1.0"
